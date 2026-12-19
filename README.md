@@ -13,13 +13,13 @@ global-socio-economic-development/
 ├── data/
 │   ├── raw/                          # Початкові Excel-файли World Bank (.xls)
 │   └── processed/                    # Очищені таблиці для аналізу та BI
-│       ├── DimCountry_2.csv          # Довідник країн (ISO alpha-3 коди та назви)
-│       ├── DimDate_2.csv             # Довідник дат (роки та десятиліття)
-│       └── FactDevelopment_2.csv     # Таблиця фактів з розрахованими категоріями
+│       ├── DimCountry.csv          # Довідник країн (ISO alpha-3 коди та назви)
+│       ├── DimDate.csv             # Довідник дат (роки та десятиліття)
+│       └── FactDevelopment.csv     # Таблиця фактів з розрахованими категоріями
 ├── notebooks/
-│   └── data_analysis_and_etl.ipynb   # Очищення, трансформація даних та візуалізації
+│   └── Social_Economic_Development.ipynb   # Очищення, трансформація даних та візуалізації
 ├── dashboards/
-│   └── dashboard (3).html            # Інтерактивний дашборд (Plotly.js)
+│   └── dashboard.html            # Інтерактивний дашборд (Plotly.js)
 └── README.md
 ```
 ## 📊 Джерела даних
