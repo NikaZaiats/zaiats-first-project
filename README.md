@@ -22,7 +22,7 @@ global-socio-economic-development/
 │   └── dashboard (3).html            # Інтерактивний дашборд (Plotly.js)
 └── README.md
 ```
-##📊 Джерела даних
+## 📊 Джерела даних
 У роботі використано три офіційні набори даних World Bank:
 
 GDP per capita (current US$) — NY.GDP.PCAP.CD (ВВП на душу населення у поточних доларах США).
@@ -31,7 +31,7 @@ Unemployment, total (% of total labor force) — SL.UEM.TOTL.ZS (загальн�
 
 Population, total — SP.POP.TOTL (загальна чисельність населення).
 
-⚙️ Етапи обробки даних (ETL)
+## ⚙️ Етапи обробки даних (ETL)
 У ноутбуці notebooks/data_analysis_and_etl.ipynb реалізовано:
 
 Трансформація (Unpivot): переведення таблиць із широкого формату (роки у стовпцях) у довгий формат (melt) для періоду 2015–2023 рр.
@@ -42,7 +42,7 @@ Population, total — SP.POP.TOTL (загальна чисельність на�
 
 Фільтрація агрегатів: за допомогою бібліотеки pycountry (з урахуванням коду XKX для Косова) відібрано 216 країн і територій (1 944 рядки) та виключено 50 регіональних/економічних агрегатів (наприклад, World, Arab World, Sub-Saharan Africa).
 
-🗄️ Модель даних (Star Schema)
+## 🗄️ Модель даних (Star Schema)
 Для зручної аналітики та подальшої інтеграції в BI-системи сформовано три таблиці:
 
 DimCountry_2.csv — Country Code (PK), Country Name.
@@ -59,7 +59,7 @@ Unemployment_Category (Low: < 5%, Medium: 5–10%, High: ≥ 10%, No data)
 
 Estimated_GDP_USD (GDP_per_capita × Population)
 
-📈 Інтерактивний дашборд
+## 📈 Інтерактивний дашборд
 Файл dashboards/dashboard (3).html — це повністю автономний веб-дашборд на базі Plotly.js, який не потребує запуску сервера.
 
 Можливості дашборду:
@@ -72,7 +72,7 @@ KPI-картки: Average GDP per capita, Total GDP (estimated), Average Unemplo
 
 Як відкрити: просто двічі клікніть на файл dashboards/dashboard (3).html, і він відкриється у вашому браузері.
 
-🛠️ Технології та бібліотеки
+## 🛠️ Технології та бібліотеки
 Python 3: pandas, numpy, pycountry, xlrd
 
 Візуалізація: plotly, matplotlib, ipywidgets
