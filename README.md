@@ -1,17 +1,23 @@
-# zaiats-first-project
-Соціально-економічний розвиток країн світу у 2015–2023 роках
+# Соціально-економічний розвиток країн світу (2015–2023)
+
+Аналітичний проєкт для дослідження макроекономічних показників країн світу (ВВП на душу населення, рівень безробіття та чисельність населення) за період **2015–2023 років** на основі відкритих даних Світового банку (World Bank).
+
+Проєкт включає повний цикл обробки даних (ETL), побудову моделі даних за схемою «зірка» (Star Schema), розрахунок аналітичних метрик у Python та інтерактивний автономний HTML-дашборд[cite: 8, 9].
+
+---
+
+## 📁 Структура проєкту
+
+```text
 global-socio-economic-development/
 ├── data/
-│   ├── raw/                          # (опційно) початкові файли World Bank (.xls)
-│   │   ├── API_NY.GDP.PCAP.CD_DS2_en_excel_v2_2403.xls
-│   │   ├── API_SL.UEM.TOTL.ZS_DS2_en_excel_v2_11331.xls
-│   │   └── API_SP.POP.TOTL_DS2_en_excel_v2_11291.xls
-│   └── processed/                    # очищені таблиці моделі "зірка"
-│       ├── DimCountry_2.csv
-│       ├── DimDate_2.csv
-│       └── FactDevelopment_2.csv
+│   ├── raw/                          # Початкові Excel-файли World Bank (.xls)
+│   └── processed/                    # Очищені таблиці для аналізу та BI
+│       ├── DimCountry_2.csv          # Довідник країн (ISO alpha-3 коди та назви)
+│       ├── DimDate_2.csv             # Довідник дат (роки та десятиліття)
+│       └── FactDevelopment_2.csv     # Таблиця фактів з розрахованими категоріями
 ├── notebooks/
-│   └── data_analysis_and_etl.ipynb   # ваш поточний Jupyter/Colab ноутбук
+│   └── data_analysis_and_etl.ipynb   # Очищення, трансформація даних та візуалізації
 ├── dashboards/
-│   └── dashboard (3).html            # автономний інтерактивний HTML-дашборд
+│   └── dashboard (3).html            # Інтерактивний дашборд (Plotly.js)
 └── README.md
