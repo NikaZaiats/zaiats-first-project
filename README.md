@@ -78,3 +78,6 @@ Python 3: pandas, numpy, pycountry, xlrd
 Візуалізація: plotly, matplotlib, ipywidgets
 
 Web-дашборд: HTML5, CSS3, JavaScript (Plotly.js 2.35.2)
+
+## Встановлення залежностей (для запуску ноутбука)
+pip install pandas numpy pycountry xlrd plotly matplotlib ipywidgets
